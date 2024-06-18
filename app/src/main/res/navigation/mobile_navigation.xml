@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/nav_home">
+
+    <fragment
+        android:id="@+id/nav_sec"
+        android:name="com.example.votesahay.ui.sector.fragment_sector_details"
+        android:label="@string/menu_sectordt"
+        tools:layout="@layout/fragment_home" />
+
+
+    <fragment
+        android:id="@+id/nav_pollingdt"
+        android:name="com.example.votesahay.ui.pollingstation.fragment_polling_details"
+        android:label="@string/menu_pollingstation"
+        tools:layout="@layout/fragment_polling_details" />
+
+
+    <fragment
+        android:id="@+id/nav_parsonaldtl"
+        android:name="com.example.votesahay.ui.personaldetails"
+        android:label="parsonal_details"
+        tools:layout="@layout/fragment_personaldetails" />
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.example.votesahay.ui.home.HomeFragment"
+        android:label="@string/menu_home"
+        tools:layout="@layout/fragment_home" />
+
+    <fragment
+        android:id="@+id/nav_syncdatabase"
+        android:name="com.example.votesahay.ui.Syncdatabase.SyncDatabase"
+        android:label="@string/menu_Syncdatabase"
+        tools:layout="@layout/fragment_sync_database" />
+
+    <fragment
+        android:id="@+id/nav_gallery"
+        android:name="com.example.votesahay.ui.gallery.GalleryFragment"
+        android:label="@string/menu_gallery"
+        tools:layout="@layout/fragment_gallery" />
+
+    <fragment
+        android:id="@+id/nav_slideshow"
+        android:name="com.example.votesahay.ui.slideshow.SlideshowFragment"
+        android:label="@string/menu_slideshow"
+        tools:layout="@layout/fragment_slideshow" />
+
+    <fragment
+        android:id="@+id/nav_aboutus"
+        android:name="com.example.votesahay.ui.aboutus.fragment_aboutus"
+        android:label="@string/menu_aboutus"
+        tools:layout="@layout/fragment_aboutus" />
+
+
+</navigation>
